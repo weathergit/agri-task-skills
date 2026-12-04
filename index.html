@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>农事任务智能记录 · 聊天填表 Demo</title>
+  <meta name="description" content="农户说话即可完成农事记录：播种、打药、除草、施肥、灌溉、收获的聊天式主动问答演示。">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">田</span>
+      <div>
+        <h1>农事任务智能记录</h1>
+        <p>聊天式主动问答 · 自动填表 Demo</p>
+      </div>
+    </div>
+    <div class="top-actions">
+      <span class="badge">公开演示</span>
+      <a class="ghost-btn" href="https://github.com/weathergit/agri-task-skills" target="_blank" rel="noopener">查看源码</a>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="col-left">
+      <div class="panel task-panel">
+        <div class="panel-head">
+          <h2>① 选择任务</h2>
+          <span class="hint">也可以直接说「记一次打药」</span>
+        </div>
+        <div id="taskGrid" class="task-grid"></div>
+      </div>
+
+      <div class="panel chat-panel">
+        <div class="panel-head">
+          <h2>② 智能体对话</h2>
+          <div class="head-actions">
+            <button id="demoBtn" class="btn btn-primary" type="button">▶ 一键演示</button>
+            <button id="resetBtn" class="btn btn-ghost" type="button">重置</button>
+          </div>
+        </div>
+        <div id="chat" class="chat" aria-live="polite">
+          <div class="msg agent">
+            <div class="avatar">农</div>
+            <div class="bubble">您好，我是农事记录助手。选一个任务，或直接告诉我您今天在地里干了什么——我问几个简单问题，大概 2 分钟，随时可以改。</div>
+          </div>
+        </div>
+        <div id="quickReplies" class="quick-replies"></div>
+        <form id="chatForm" class="chat-input" autocomplete="off">
+          <input id="chatInput" type="text" placeholder="像平时说话一样回答，例如：东头地块，3 亩">
+          <button type="submit" id="sendBtn">发送</button>
+        </form>
+        <p class="tip">试试：「改用药量」「不知道」「跳过」「保存」</p>
+      </div>
+    </section>
+
+    <section class="col-right">
+      <div class="panel form-panel">
+        <div class="panel-head">
+          <h2>③ 表单填充实时预览</h2>
+          <span id="progressText" class="hint">尚未开始</span>
+        </div>
+        <div class="progress"><div id="progressBar" class="progress-bar"></div></div>
+        <div id="formPreview" class="form-preview">
+          <p class="empty-state">选择任务后，这里会同步显示已采集的字段。</p>
+        </div>
+      </div>
+
+      <div class="panel json-panel">
+        <div class="panel-head">
+          <h2>④ 结构化数据（写入 APP 表单）</h2>
+          <button id="copyBtn" class="btn btn-ghost btn-sm" type="button">复制 JSON</button>
+        </div>
+        <pre id="jsonOutput" class="json-output">{
+  "task_type": null,
+  "common": {},
+  "task_data": {},
+  "meta": { "status": "draft" }
+}</pre>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>演示版说明：本页用规则引擎模拟技能包的问答流程，字段、分支与安全提示来自仓库中的 7 个 Skill；不调用真实大模型，也不上传任何数据。</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
