@@ -1,0 +1,231 @@
+[
+  {
+    "task_type": "sowing",
+    "common": {
+      "plot_id": "东头地块",
+      "plot_area_mu": 3,
+      "work_date": "2026-12-03",
+      "crop_name": "水稻",
+      "crop_variety": "YD6",
+      "growth_stage": "育秧",
+      "operator_name": "本人",
+      "weather_condition": "晴",
+      "temperature_c": 18,
+      "photos": []
+    },
+    "task_data": {
+      "sowing_method": "机插",
+      "seed_source": "自留种",
+      "seed_rate_kg_mu": 1.5,
+      "seed_total_kg": 4.5,
+      "seed_treatment": "未处理",
+      "row_spacing_cm": 30,
+      "plant_spacing_cm": 12,
+      "seeds_per_hill": 3,
+      "previous_crop": "小麦",
+      "soil_moisture": "适宜"
+    },
+    "meta": {
+      "status": "saved",
+      "record_id": "TEST-SOW-001",
+      "source": "voice_chat",
+      "created_at": "2026-12-04T11:35:00+08:00",
+      "unknown_fields": [],
+      "estimated_fields": [],
+      "warnings": []
+    }
+  },
+  {
+    "task_type": "spraying",
+    "common": {
+      "plot_id": "东头地块",
+      "plot_area_mu": 3,
+      "work_date": "2026-12-03",
+      "crop_name": "水稻",
+      "growth_stage": "孕穗",
+      "operator_name": "本人",
+      "weather_condition": "晴",
+      "temperature_c": 28,
+      "wind_level": 2,
+      "rain_24h_mm": 0,
+      "photos": [{"type": "pesticide_label", "uri": "app://img/test_001.jpg"}]
+    },
+    "task_data": {
+      "target_type": "虫害",
+      "target_name": "稻飞虱",
+      "pesticide_name": "吡虫啉",
+      "active_ingredient": "吡虫啉 10%",
+      "formulation": "可湿性粉剂",
+      "dosage_per_mu": 30,
+      "dosage_unit": "g",
+      "water_volume_l_mu": 40,
+      "application_method": "背负式喷雾",
+      "equipment": "背负式喷雾器",
+      "mix_count": 1,
+      "safety_gear": true,
+      "safety_interval_days": 14
+    },
+    "meta": {
+      "status": "saved",
+      "record_id": "TEST-SPRAY-001",
+      "source": "voice_chat",
+      "created_at": "2026-12-04T11:35:00+08:00",
+      "unknown_fields": ["dilution_ratio"],
+      "estimated_fields": [],
+      "warnings": []
+    }
+  },
+  {
+    "task_type": "weeding",
+    "common": {
+      "plot_id": "南头地块",
+      "plot_area_mu": 2,
+      "work_date": "2026-12-02",
+      "crop_name": "玉米",
+      "growth_stage": "苗期",
+      "operator_name": "本人",
+      "weather_condition": "晴",
+      "temperature_c": 25,
+      "wind_level": 1,
+      "rain_24h_mm": 0,
+      "photos": []
+    },
+    "task_data": {
+      "method": "化学除草",
+      "weed_species": "马唐、稗草",
+      "weed_type": "单子叶",
+      "weed_density": "中",
+      "herbicide_name": "草甘膦异丙胺盐",
+      "herbicide_type": "灭生性",
+      "herbicide_stage": "苗后",
+      "active_ingredient": "草甘膦异丙胺盐 41%",
+      "dosage_per_mu": 100,
+      "water_volume_l_mu": 30,
+      "directional_spray": true,
+      "effect_check_date": "2026-12-10"
+    },
+    "meta": {
+      "status": "saved",
+      "record_id": "TEST-WEED-001",
+      "source": "voice_chat",
+      "created_at": "2026-12-04T11:35:00+08:00",
+      "unknown_fields": [],
+      "estimated_fields": [],
+      "warnings": []
+    }
+  },
+  {
+    "task_type": "fertilizing",
+    "common": {
+      "plot_id": "东头地块",
+      "plot_area_mu": 3,
+      "work_date": "2026-12-04",
+      "crop_name": "小麦",
+      "growth_stage": "分蘖",
+      "operator_name": "本人",
+      "weather_condition": "晴",
+      "temperature_c": 6,
+      "photos": []
+    },
+    "task_data": {
+      "fertilizer_category": "无机肥（矿物肥）",
+      "fertilizer_name": "复合肥",
+      "brand": "示例牌",
+      "nutrient_n_p_k": "15-15-15",
+      "dosage_kg_mu": 40,
+      "dosage_total_kg": 120,
+      "application_stage": "追肥",
+      "application_method": "条施",
+      "application_depth_cm": 8,
+      "distance_from_plant_cm": 10,
+      "with_irrigation": true,
+      "cost_yuan": 360
+    },
+    "meta": {
+      "status": "saved",
+      "record_id": "TEST-FERT-001",
+      "source": "voice_chat",
+      "created_at": "2026-12-04T13:40:00+08:00",
+      "unknown_fields": [],
+      "estimated_fields": [],
+      "warnings": []
+    }
+  },
+  {
+    "task_type": "irrigation",
+    "common": {
+      "plot_id": "东头地块",
+      "plot_area_mu": 3,
+      "work_date": "2026-12-04",
+      "crop_name": "小麦",
+      "growth_stage": "分蘖",
+      "operator_name": "本人",
+      "weather_condition": "晴",
+      "temperature_c": 6,
+      "start_time": "08:00",
+      "end_time": "12:00",
+      "photos": []
+    },
+    "task_data": {
+      "irrigation_method": "漫灌",
+      "water_source": "机井",
+      "duration_hours": 4,
+      "flow_rate_m3_h": 60,
+      "water_volume_m3_mu": 80,
+      "soil_moisture_before": "偏干",
+      "soil_moisture_after": "适宜",
+      "fertigation": false,
+      "drainage": "良好",
+      "energy_cost_yuan": 60
+    },
+    "meta": {
+      "status": "saved",
+      "record_id": "TEST-IRR-001",
+      "source": "voice_chat",
+      "created_at": "2026-12-04T13:40:00+08:00",
+      "unknown_fields": [],
+      "estimated_fields": ["water_volume_m3_mu"],
+      "warnings": []
+    }
+  },
+  {
+    "task_type": "harvest",
+    "common": {
+      "plot_id": "东头地块",
+      "plot_area_mu": 3,
+      "work_date": "2026-11-28",
+      "crop_name": "水稻",
+      "crop_variety": "YD6",
+      "growth_stage": "成熟",
+      "operator_name": "本人",
+      "weather_condition": "晴",
+      "temperature_c": 12,
+      "photos": [{"type": "weighbridge", "uri": "app://img/test_002.jpg"}]
+    },
+    "task_data": {
+      "harvest_method": "机械收获",
+      "machinery_model": "收割机 XX",
+      "harvest_area_mu": 3,
+      "yield_kg": 1800,
+      "yield_per_mu_kg": 600,
+      "moisture_pct": 15,
+      "product_part": "籽粒",
+      "grade": "二级",
+      "seed_kept_kg": 20,
+      "straw_handling": "还田",
+      "sale_price_yuan_kg": 3.0,
+      "total_income_yuan": 5400,
+      "sales_channel": "粮站",
+      "storage_location": "自家仓"
+    },
+    "meta": {
+      "status": "saved",
+      "record_id": "TEST-HARV-001",
+      "source": "voice_chat",
+      "created_at": "2026-12-04T13:40:00+08:00",
+      "unknown_fields": [],
+      "estimated_fields": [],
+      "warnings": []
+    }
+  }
+]

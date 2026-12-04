@@ -1,0 +1,60 @@
+{
+  "version": "1.0",
+  "source_screen": "选择任务",
+  "tasks": [
+    {
+      "id": "sowing",
+      "name": "播种",
+      "app_subtitle": "记录播种情况",
+      "aliases": ["播种", "下种", "种上了", "种地", "育苗", "插秧", "直播", "机插"],
+      "skill_path": "../agri-task-sowing/SKILL.md",
+      "required_task_keys": ["sowing_method", "seed_rate_kg_mu", "seed_treatment"],
+      "quick_replies": ["撒播", "条播", "点播", "穴播", "育苗移栽", "机插", "直播"]
+    },
+    {
+      "id": "spraying",
+      "name": "打药",
+      "app_subtitle": "杀菌剂、杀虫剂、草甘膦、除草剂等",
+      "aliases": ["打药", "喷药", "用药", "施药", "防虫", "防病", "杀菌", "草甘膦", "飞防"],
+      "skill_path": "../agri-task-spraying/SKILL.md",
+      "required_task_keys": ["target_type", "target_name", "pesticide_name", "dosage_per_mu", "dosage_unit", "water_volume_l_mu", "application_method"],
+      "quick_replies": ["虫害", "病害", "草害", "杀菌剂", "杀虫剂", "除草剂", "无人机飞防"]
+    },
+    {
+      "id": "weeding",
+      "name": "除草",
+      "app_subtitle": "除草剂、杂草防治",
+      "aliases": ["除草", "薅草", "锄地", "灭草", "化学除草", "人工除草", "除草剂"],
+      "skill_path": "../agri-task-weeding/SKILL.md",
+      "required_task_keys": ["method", "weed_species", "weed_density"],
+      "quick_replies": ["人工拔除", "中耕锄草", "化学除草", "割草", "覆盖"]
+    },
+    {
+      "id": "fertilizing",
+      "name": "施肥",
+      "app_subtitle": "矿物肥料或有机肥料",
+      "aliases": ["施肥", "上肥", "追肥", "基肥", "撒肥", "叶面肥", "有机肥", "复合肥"],
+      "skill_path": "../agri-task-fertilizing/SKILL.md",
+      "required_task_keys": ["fertilizer_category", "fertilizer_name", "dosage_kg_mu", "application_stage", "application_method"],
+      "quick_replies": ["有机肥", "复合肥", "尿素", "磷肥", "钾肥", "叶面肥", "基肥", "追肥"]
+    },
+    {
+      "id": "irrigation",
+      "name": "灌溉",
+      "app_subtitle": "记录灌溉情况",
+      "aliases": ["灌溉", "浇水", "放水", "进水", "浇地", "滴灌", "喷灌", "漫灌"],
+      "skill_path": "../agri-task-irrigation/SKILL.md",
+      "required_task_keys": ["irrigation_method", "water_source", "water_volume_m3_mu"],
+      "quick_replies": ["漫灌", "沟灌", "喷灌", "滴灌", "微喷", "机井", "河水"]
+    },
+    {
+      "id": "harvest",
+      "name": "收获",
+      "app_subtitle": "记录收获产量",
+      "aliases": ["收获", "收割", "收庄稼", "采收", "测产", "卖粮", "装车", "产量"],
+      "skill_path": "../agri-task-harvest/SKILL.md",
+      "required_task_keys": ["harvest_method", "harvest_area_mu", "yield_kg", "moisture_pct"],
+      "quick_replies": ["人工收获", "机械收获", "分段收获", "籽粒", "果实", "测产"]
+    }
+  ]
+}
