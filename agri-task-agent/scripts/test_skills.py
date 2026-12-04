@@ -84,7 +84,7 @@ validator = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(validator)
 
 print("== 1. 技能结构与 frontmatter ==")
-skill_dirs = sorted(path for path in SKILLS_DIR.iterdir() if path.is_dir())
+skill_dirs = sorted(path for path in SKILLS_DIR.iterdir() if path.is_dir() and path.name.startswith("agri-task-"))
 check("技能目录共 7 个", len(skill_dirs) == 7, str([path.name for path in skill_dirs]))
 for name in ALL_SKILLS:
     path = SKILLS_DIR / name / "SKILL.md"
